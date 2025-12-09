@@ -1,0 +1,5 @@
+com/yourname/downloadmanager/Main.class
+com/yourname/downloadmanager/FileDownloader.class
+com/yourname/downloadmanager/ChunkDownloader.class
+com/yourname/downloadmanager/FileUtils.class
+com/yourname/downloadmanager/DownloadManager.class
